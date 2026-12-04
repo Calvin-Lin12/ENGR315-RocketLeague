@@ -139,7 +139,19 @@ From the data, we found that factors `Up` and `Slow` have the strongest positive
 ...
 
 ## Conclusions: (sub-task-7)
-Just have the title as a placeholder to be populated later
+### Question 1: Input Timings & Skillshot Prediction
+#### Answer: Jump and boost timings alone cannot predict which skillshot a player is performing.
+#### Expected vs. Actual: We expected distinct timing windows for each trick, but the box-plot ranges overlapped across all six mechanics (aside from outliers in Musty Flicks and Power Shots, plus higher averages for Ceiling Shot boost at 0.784s and Wave Dash jump at 0.812s).
+#### Clear trend? No. Input duration by itself does not separate the tricks, so future work should include more features like car orientation and rotation.
+### Question 2: Action Sequences & Player Variance
+#### Answer: Broad action orders repeat consistently for specific tricks, though individual player variance cannot be confirmed.
+#### Expected vs. Actual: As expected, a chi-square test (p = 1.12 * 10^{-10}) showed that jump-first vs. boost-first order depends on the trick—for example, boost came first in 75.6% of Air Dribbles, while jump came first in most Ceiling Shots (63.3%), Front Flicks (58.7%), Musty Flicks (52.8%), and Power Shots (65.0%).
+#### Clear trend? Yes (by trick) / No (by player). Trick-level patterns are clear, but answering the player-variance question requires a dataset with player IDs.
+### Question 3: Multivariate Linear Regression & Shot Success
+#### Answer: The model reached 88.93% accuracy, with Up (+0.1932) and Slow (+0.1757) showing the strongest positive links to success and Distance to Wall (-0.0725) showing the strongest negative link.
+#### Expected vs. Actual: We expected a strong linear fit, but the low R^2 (0.2952) reveals that high accuracy came mostly from class imbalance (255 successes vs. 43 failures) rather than true predictive power.
+#### Clear trend? No. Linear regression does not strongly explain shot outcomes, so future analysis should balance the classes and test nonlinear models like random forests or logistic regression.
+
 ## Actions that need to be completed:
 * [ ] Clean and preprocess the raw Rocket League CSV dataset.
 * [ ] Write initial Python scripts to parse variables (`BallSpeed`, `PlayerSpeed`, `SequenceLabel`).
