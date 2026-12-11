@@ -160,6 +160,30 @@ Expected vs. Actual: We expected a strong linear fit, but the low R^2 (0.2952) r
 
 Clear trend? No. Linear regression does not strongly explain shot outcomes, so future analysis should balance the classes and test nonlinear models like random forests or logistic regression.
 
+## Sub-Task-8: Individual Reflections
+### Logan McElwain
+How do you feel about the process? What surprised you along the way? What did you learn about the questions asked, the data, and this approach to answering those questions? If you had to do it again, what would you do differently?
+You have come a long way since the start of this assignment, and even more, since the start of the course. Reflect on your growth so far. How does this make you feel? Do you feel better about your skills? How about your study/work habits? Have they improved (or not) over the semester? What feedback do you have for the instructors on this assignment and the lectures/labs/assignments we provided to prepare you for this?
+Each team member should provide their responses, individually to these questions, and include them in the report.
+
+
+### Daniel Teach
+Process & Surprises: Working on Question 2 was frustrating at first while cleaning up the messy button labels, but it felt good once the graphs and tests worked. I was surprised by how much the first button pressed changed by trick, like boost coming first in 75.6% of Air Dribbles compared to jump coming first in 65.0% of Power Shots, and that we couldn't check individual player habits because player IDs weren't in the data.
+
+What I Learned & What I Would Do Differently: I learned that you can only answer questions that your data actually has info for, since our code found clear trick patterns even though it couldn't show player differences. If I did it again, I would check what info is missing from the file right away and look at the whole button order instead of just the first move.
+
+Personal Growth & Skills: Compared to the start of the semester, I feel way more comfortable using Python to clean up messy files and make graphs. My work habits got better too, especially splitting our work into separate files (Question_2.py) and using GitHub so we didn't overwrite each other's code.
+
+Course Feedback: The class lectures and labs gave us a good base for cleaning data and making charts. One thing that would help is a quick lab example showing how to deal with messy text labels or missing info in a dataset.
+
+
+### Calvin Lin
+
+How do you feel about the process? What surprised you along the way? What did you learn about the questions asked, the data, and this approach to answering those questions? If you had to do it again, what would you do differently?
+You have come a long way since the start of this assignment, and even more, since the start of the course. Reflect on your growth so far. How does this make you feel? Do you feel better about your skills? How about your study/work habits? Have they improved (or not) over the semester? What feedback do you have for the instructors on this assignment and the lectures/labs/assignments we provided to prepare you for this?
+Each team member should provide their responses, individually to these questions, and include them in the report.
+
+
 ## Actions that need to be completed:
 * [ ] Clean and preprocess the raw Rocket League CSV dataset.
 * [ ] Write initial Python scripts to parse variables (`BallSpeed`, `PlayerSpeed`, `SequenceLabel`).
