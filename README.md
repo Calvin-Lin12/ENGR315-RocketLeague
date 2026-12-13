@@ -178,7 +178,9 @@ Course Feedback: The class lectures and labs gave us a good base for cleaning da
 
 
 ### Calvin Lin
-Personal Growth & Skills: For question 3 specifically, I learned more about statistics and how machines do math and calculate probabilities. Additionally, I also learned more about GitHub and the VS Code environment from this project. It was fun to figure out the code logic on my own, but if I had to do it again, I would definitely do more research beforehand. This made me feel more confident in learning code and self-teaching in general; although the course provided a lot of materials for learning Python, I found teaching myself the most rewarding when it comes to coding. I also learned to rely on teammates and mitigate issues as well. 
+Process & Surprises: My process was a lot of trial by fire; I originally tried to use K-means clustering to determine whether a shot was successful, but it turned out to be much more complicated than I expected. I switched to multivariable linear regression because it was much more manageable and straightforward. 
+
+Personal Growth & Skills: For question 3 specifically, I learned more about statistics and how machines calculate probabilities. Additionally, I also learned more about GitHub and the VS Code environment from this project. It was fun to figure out the code logic on my own, but if I did it again, I would definitely do more research beforehand. This made me feel more confident in learning code and self-teaching in general; although the course provided a lot of materials for learning Python, I found teaching myself the most rewarding when it comes to coding. I also learned to rely on teammates and mitigate issues. 
 
 Course Feedback: The lab assignments properly prepared me for most of this assignment. However, it would be nice to have examples of more in-depth subjects such as machine learning, so something like a slideshow or Python examples of concepts such as clustering or filtering would be interesting to have for future students to look at.
 
