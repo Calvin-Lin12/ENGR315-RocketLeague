@@ -193,12 +193,12 @@ Course Feedback: The lab assignments properly prepared me for most of this assig
 * [ ] Generate statistical distribution plots for Question 1.
 * [ ] Perform chi-square contingency analysis for Question 2 speed categories.
 * [ ] Implement time-series plotting scripts for Question 3.
-* **Current Hurdles:** Handling missing or noisy sequence label formatting in the raw dataset.
+
 # References / Data Sources:
-# Dataset: UCI Machine Learning Repository (Rocket League)
-# https://archive.ics.uci.edu/dataset/858/rocket+league+skillshots
-#
-# Libraries:
-# Pandas: https://pandas.pydata.org/docs/
-# NumPy: https://numpy.org/doc/
-# Matplotlib: https://matplotlib.org/stable/
+* Dataset: UCI Machine Learning Repository (Rocket League)
+* https://archive.ics.uci.edu/dataset/858/rocket+league+skillshots
+*
+* Libraries:
+* Pandas: https://pandas.pydata.org/docs/
+* NumPy: https://numpy.org/doc/
+* Matplotlib: https://matplotlib.org/stable/
