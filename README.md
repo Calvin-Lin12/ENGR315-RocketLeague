@@ -187,18 +187,10 @@ Personal Growth & Skills: For question 3 specifically, I learned more about stat
 Course Feedback: The lab assignments properly prepared me for most of this assignment. However, it would be nice to have examples of more in-depth subjects such as machine learning, so something like a slideshow or Python examples of concepts such as clustering or filtering would be interesting to have for future students to look at.
 
 
-## Actions that need to be completed:
-* [ ] Clean and preprocess the raw Rocket League CSV dataset.
-* [ ] Write initial Python scripts to parse variables (`BallSpeed`, `PlayerSpeed`, `SequenceLabel`).
-* [ ] Generate statistical distribution plots for Question 1.
-* [ ] Perform chi-square contingency analysis for Question 2 speed categories.
-* [ ] Implement time-series plotting scripts for Question 3.
-
 # References / Data Sources:
-* Dataset: UCI Machine Learning Repository (Rocket League)
+Dataset: UCI Machine Learning Repository (Rocket League)
 * https://archive.ics.uci.edu/dataset/858/rocket+league+skillshots
-*
-* Libraries:
+Libraries:
 * Pandas: https://pandas.pydata.org/docs/
 * NumPy: https://numpy.org/doc/
 * Matplotlib: https://matplotlib.org/stable/
