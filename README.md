@@ -162,9 +162,13 @@ Clear trend? No. Linear regression does not strongly explain shot outcomes, so f
 
 ## Sub-Task-8: Individual Reflections
 ### Logan McElwain
-How do you feel about the process? What surprised you along the way? What did you learn about the questions asked, the data, and this approach to answering those questions? If you had to do it again, what would you do differently?
-You have come a long way since the start of this assignment, and even more, since the start of the course. Reflect on your growth so far. How does this make you feel? Do you feel better about your skills? How about your study/work habits? Have they improved (or not) over the semester? What feedback do you have for the instructors on this assignment and the lectures/labs/assignments we provided to prepare you for this?
-Each team member should provide their responses, individually to these questions, and include them in the report.
+Process & Surprises: Question 1 was probably the simplest to answer of the three that we asked. The strategy used for this was to calculate jump and boost timings and then gathering statistics for the times calculated. I was surprised that the range of timings for the jump and boost buttons varied as much as they did. This wide range of data for each timing meant that it wasn't possible to tell what shot was being performed based on the timing alone. 
+
+Personal Growth and Skills: Over the course of this project, I was able to improve on my coding skills and become much more familiar with coding from scratch. Question 1 was fairly simple as two functions managed most of the calculations. I was able to improve on my problem solving skills as the code took some trial and error to get working properly. I also learned to split the code across multiple files so updates could be made to the GitHub without interfering with another group mates code. 
+
+What I would do differently: If I were to try and answer question 1 again, I would also incorporate statistics for some of the other variables in the data set. I think using some of the distance variables and the slide variable might help to at least narrow down the possible shots it could be. 
+
+Course Feedback: The assignments that we were given throughout this semester helped to prepare me for this project. I found it difficult to focus during some of lectures but I think that is just in the nature of the course. It would be helpful to include a few more labs and assignments on data processing/filtering.
 
 
 ### Daniel Teach
